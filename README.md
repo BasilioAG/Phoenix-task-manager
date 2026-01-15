@@ -1,18 +1,25 @@
-# TaskManager
+# Phoenix Task Manager API
 
-To start your Phoenix server:
+Simple REST API built with Elixir and Phoenix.
 
-* Run `mix setup` to install and setup dependencies
-* Start Phoenix endpoint with `mix phx.server` or inside IEx with `iex -S mix phx.server`
+## Tech stack
+- Elixir
+- Phoenix
+- PostgreSQL
+- Ecto
 
-Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
+## Features
+- CRUD for tasks
+- JSON API
+- Proper separation of concerns using contexts
 
-Ready to run in production? Please [check our deployment guides](https://hexdocs.pm/phoenix/deployment.html).
+## How to run locally
 
-## Learn more
+```bash
+mix deps.get
+mix ecto.create
+mix ecto.migrate
+mix phx.server
 
-* Official website: https://www.phoenixframework.org/
-* Guides: https://hexdocs.pm/phoenix/overview.html
-* Docs: https://hexdocs.pm/phoenix
-* Forum: https://elixirforum.com/c/phoenix-forum
-* Source: https://github.com/phoenixframework/phoenix
+API available at:
+http://localhost:4000/api/tasks
